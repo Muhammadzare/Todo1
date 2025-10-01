@@ -1,0 +1,2 @@
+1|shoping|buy foods|1111-22-33|1
+2|gyyym|runnig|1111-22-34|0
